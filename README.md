@@ -43,7 +43,11 @@ EcoLearning/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="1874" height="935" alt="image" src="https://github.com/user-attachments/assets/eac454ac-dbe2-4813-b04e-cb2bc22b0105" />
+<img width="1904" height="939" alt="image" src="https://github.com/user-attachments/assets/7139a27e-c759-4486-a4b4-c8d02f69cbe3" />
+<img width="1861" height="944" alt="image" src="https://github.com/user-attachments/assets/5fdc9b42-8729-48f0-849e-4a9905a815d6" />
+
+
 
 ## Instalación y ejecución local
 
